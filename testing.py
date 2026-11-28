@@ -52,7 +52,7 @@ from pathlib import Path
 try:
     from ngrok_urls import KAGGLE_SERVER_URL
 except ImportError:
-    KAGGLE_SERVER_URL = os.environ.get("KAGGLE_SERVER_URL", "https://uncrown-partridge-zigzagged.ngrok-free.dev")
+    KAGGLE_SERVER_URL = os.environ.get("KAGGLE_SERVER_URL", "  ")
 
 sys.path.insert(0, str(Path(__file__).parent))
 from KAGGLE_services.client_api import BringHomeClient

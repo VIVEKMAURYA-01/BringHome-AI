@@ -8,9 +8,9 @@ This project was collaboratively designed and developed by:
 
 | Developer | Role |
 |---|---|
-| **VIVEK KUMAR MAURYA**(https://github.com/VIVEKMAURYA-01) | DEVELOPER  | 
-| **AJIT SINGH**(https://github.com/iamtheajitsingh) | CO-DEVELOPER | 
-| **AVINASH KUMAR**(https://github.com/conveytoav ) | FRONTEND DEVELOPER | 
+| [**VIVEK KUMAR MAURYA**](https://github.com/VIVEKMAURYA-01) | DEVELOPER  | 
+| [**AJIT SINGH**](https://github.com/iamtheajitsingh) | CO-DEVELOPER | 
+| [**AVINASH KUMAR**](https://github.com/conveytoav ) | FRONTEND DEVELOPER | 
 
 ### Contributions
 Both developers contributed to the planning, development, implementation, and improvement of this project.

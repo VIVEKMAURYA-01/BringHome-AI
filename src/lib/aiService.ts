@@ -41,15 +41,6 @@ export interface ArcFaceCompareResponse {
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
 /**
- * Fetch an image URL and convert it to a File object.
- */
-async function urlToFile(url: string, filename = 'image.jpg'): Promise<File> {
-  const response = await fetch(url);
-  const blob = await response.blob();
-  return new File([blob], filename, { type: blob.type || 'image/jpeg' });
-}
-
-/**
  * Convert a File or Blob to base64 string.
  */
 function fileToBase64(file: File | Blob): Promise<string> {

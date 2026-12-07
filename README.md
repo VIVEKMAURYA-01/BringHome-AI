@@ -1,29 +1,22 @@
-# BringHome AI — Production Architecture & Technical Documentation
+# BringHome AI
 
-# Project Credits
+BringHome AI helps citizens report a missing person and lets authorized reviewers compare found-person photos with reported cases. AI results are candidates for human review.
 
-## Developed By
+Built at Deen Dayal Upadhyaya College, University of Delhi, by [Vivek Kumar Maurya](https://github.com/VIVEKMAURYA-01) and [Ajit Singh](https://github.com/iamtheajitsingh) (developers), and [Avinash Kumar](https://github.com/conveytoav) (frontend developer).
 
-This project was collaboratively designed and developed by:
+## Run the frontend
 
-| Developer | Role |
-|---|---|
-| [**VIVEK KUMAR MAURYA**](https://github.com/VIVEKMAURYA-01) | DEVELOPER  | 
-| [**AJIT SINGH**](https://github.com/iamtheajitsingh) | DEVELOPER | 
-| [**AVINASH KUMAR**](https://github.com/conveytoav ) | FRONTEND DEVELOPER | 
+Use Node.js 22, run `npm ci`, and copy `.env.example` to `.env.local`. Fill in the Supabase project URL, browser publishable or anon key, and the HTTPS URL of the combined model server. Run `npm run dev`. Run `npm run typecheck`, `npm run lint`, and `npm run build` before submitting changes.
 
-### Contributions
-Both developers contributed to the planning, development, implementation, and improvement of this project.
+## Deploy to Vercel
 
-**Project:** Reunite AI
+Import this repository using the Vite preset, repository root, build command `npm run build`, and output directory `dist`. Set the three variables from `.env.example` in Vercel and redeploy after changing them. The frontend needs a separately running Supabase project and model server. When the model tunnel changes, update its URL and rebuild.
 
-*Built with collaboration, innovation, and a shared vision.*
+Use synthetic images for a public demo. Before using real reports, verify the deployed database and storage access policies. Disable the old test-account provisioning function and rotate or disable any previously published demo logins in the live Supabase project.
 
-> **Project:** BringHome AI — Missing Person Identification System
-> **Institution:** Deen Dayal Upadhyaya College, University of Delhi
-> **Stack:** React + TypeScript + Vite · Supabase (PostgreSQL + Auth + Storage) · Python Flask (Kaggle GPU) · PyTorch · TensorFlow · InsightFace
+## Architecture
 
----
+The frontend uses React, TypeScript and Vite. Supabase provides PostgreSQL, authentication and image storage. A separate Flask service runs the image processing and matching models.
 
 ## Table of Contents
 
